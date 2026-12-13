@@ -10,7 +10,13 @@ $$
 
 The result needs independent mathematical review. Read [the proof](submission/proof.md) for the reduction, estimates, reconstruction and scope. No claim is made for all ratios in the interval or for the proposed infinite sequence.
 
-## How to verify
+## Two ways to review this claim
+
+The [overlap proof](submission/proof.md) gives the narrow mass interval above. A [second proof using moments of the contact force](force-check/proof.md) derives the mass from a continuous full-line profile. It uses a different matrix, with 337 nodes and no parameter for the mass. It gives a wider enclosure on its own. Both arguments use the same polynomial seed and reflection symmetry. See §§6–7 of the second proof for consistency, double-exponential tail bounds, momentum and energy.
+
+Run the additional check from this directory with **python -I -B force-check/verify_force.py**. See [reconstruction steps](force-check/README.md), [results](force-check/check_output.txt) and [selected events](force-check/events.jsonl). All three programs verify finite estimates. The analytic arguments still require independent review.
+
+## How to verify the overlap proof
 
 Run from the root of this folder. The certificate check uses the Python standard library only. The optional second check uses Node.js BigInt. The checks were tested with Python 3.15 and Node.js 24.13.1.
 

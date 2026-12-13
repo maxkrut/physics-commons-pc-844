@@ -1,0 +1,10 @@
+Force-only inverse mass from moments 2.9167633232820274 eta 0.34284578114989833
+Displacement residual before contact law 2.419037112383477e-14
+Derivative at grid 30.81973227088422 inverse defect 1.2118885240808973e-08 forcing 30.750869894113997
+Lifted inverse 104.1594067665032
+Lipschitz bound 0.238463847843817 ball fraction 0.5534206860588393
+Mass ratio interval in units 1e-14 34284578103588 34284578126392
+Momentum interval in units 1e-12 1317654440659 1317654440740
+Energy interval in units 1e-12 590762964913 590762965034
+48-phase center diagnostic, max errors P and E 0.0 1.7958693053406765e-15
+PASS. All finite checks use exact integers and fractions.
