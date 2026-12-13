@@ -1,0 +1,4 @@
+residual 2.415449524409578e-14
+matrix defect 5.893229995689983e-9
+preconditioned forcing bound 17.833605081805736
+PASS. Integer audit of the finite certificate.

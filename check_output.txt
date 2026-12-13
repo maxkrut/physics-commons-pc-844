@@ -1,0 +1,8 @@
+grid 24 degree 8 eta 0.3428457811498983
+residual 2.4154495244095777e-14
+inverse defect 5.893229995689983e-09 preconditioned forcing 17.833605081805736
+finite inverse 18.833605186903274 interpolation factor 0.17166046394312878
+infinite inverse 22.73657644853766
+contraction 0.0020462973371467375 ball fraction 0.5512368250303697
+eta interval (units 1e-14) 34284578114942 34284578115037
+PASS: strict rational inequalities.
