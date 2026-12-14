@@ -1,0 +1,11 @@
+grid rows 337 matrix entries 113569
+center eta from force 0.3428457811498983
+upper estimate on ES 30.81973227088422
+maximizing grid index -72
+weighted defect 1.211888524080897e-08
+preconditioned forcing bound 30.750869894114
+conservative projection factor 0.6262695923014384
+conservative inverse bound 106.3601009074472
+contraction bound 0.251835375
+ball fraction bound 0.595585375
+PASS. Row estimates and conditional scalar bounds only.

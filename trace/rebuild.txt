@@ -1,0 +1,50 @@
+NumPy 2.3.5
+construct.py
+step 0 1.1302918143975271e-06 5.143380725532553e-06
+step 1 2.2867586713104515e-09 6.4586689615614865e-09
+step 2 1.3322676295501878e-15 1.6720123037170983e-15
+grid 12 degree 4 eta 0.3428464053298897 range -1.028659393074107e-18 0.6541228195545065
+step 0 0.0012216149900410311 0.0008324935004963896
+step 1 1.1812490513518625e-06 7.506589886477848e-07
+step 2 1.5912826611952369e-12 1.6874028404867344e-12
+step 3 1.6653345369377348e-15 1.2137007628305898e-14
+grid 24 degree 8 eta 0.342845781151349 range -2.2865411233189258e-30 0.6544076809829151
+step 0 0.00021324930017652122 0.00020911417033533982
+step 1 3.737127562963849e-08 2.358851984073528e-08
+step 2 6.106226635438361e-15 5.7818174793013795e-15
+grid 96 degree 8 eta 0.3428457811498983 range 2.0831987719273124e-43 0.654482386392045
+inverse.py
+matrix dimension 387 floating inverse residual 1.8285897096630317e-13
+profile.json byte match True
+inverse.json byte match True
+verify.py
+grid 24 degree 8 eta 0.3428457811498983
+residual 2.4154495244095777e-14
+inverse defect 5.893229995689983e-09 preconditioned forcing 17.833605081805736
+finite inverse 18.833605186903274 interpolation factor 0.17166046394312878
+infinite inverse 22.73657644853766
+contraction 0.0020462973371467375 ball fraction 0.5512368250303697
+eta interval (units 1e-14) 34284578114942 34284578115037
+PASS: strict rational inequalities.
+audit.mjs
+residual 2.415449524409578e-14
+matrix defect 5.893229995689983e-9
+preconditioned forcing bound 17.833605081805736
+PASS. Integer audit of the finite certificate.
+Exact shape comparison passed. No reciprocal mass passed to force solver.
+build.py
+mass ratio 0.34284578114989817 moments 0.9812403324314501 0.3364141082682463 q bound 95.12086209679464
+dimension 337 floating inverse defect 3.766808794660835e-14
+force-check/force-inverse.json byte match True
+verify_force.py
+Force-only inverse mass from moments 2.9167633232820274 eta 0.34284578114989833
+Displacement residual before contact law 2.419037112383477e-14
+Derivative at grid 30.81973227088422 inverse defect 1.2118885240808973e-08 forcing 30.750869894113997
+Lifted inverse 104.1594067665032
+Lipschitz bound 0.238463847843817 ball fraction 0.5534206860588393
+Mass ratio interval in units 1e-14 34284578103588 34284578126392
+Momentum interval in units 1e-12 1317654440659 1317654440740
+Energy interval in units 1e-12 590762964913 590762965034
+48-phase center diagnostic, max errors P and E 0.0 1.7958693053406765e-15
+PASS. All finite checks use exact integers and fractions.
+PASS. Central-entry mutation rejected by the finite certificate check.
